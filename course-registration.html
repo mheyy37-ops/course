@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightPath Academy - Online Course Registration</title>
+</head>
+<body>
+
+    <header id="home">
+        <h1>BrightPath Academy</h1>
+        <p>Explore our online courses, view course details and register in a few simple steps.</p>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#registration">Registration</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section id="categories">
+            <h2>Course Categories</h2>
+            <ul>
+                <li>Programming and Software Development</li>
+                <li>Data Science and Analytics</li>
+                <li>Design and Multimedia</li>
+                <li>Business and Marketing</li>
+            </ul>
+
+            <h3>How to Enrol</h3>
+            <ol>
+                <li>Choose a category.</li>
+                <li>Compare the courses and check eligibility.</li>
+                <li>Fill in the registration form.</li>
+                <li>Submit the form.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+            <table border="1">
+                <caption>Courses open for registration</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Course Name</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Duration</th>
+                        <th scope="col">Fees</th>
+                        <th scope="col">Eligibility</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row"><a href="#web-development">Web Development</a></th>
+                        <td>Build websites using HTML, CSS and JavaScript.</td>
+                        <td>3 months</td>
+                        <td>&#8377;12,000</td>
+                        <td>Class 12 pass</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="#python-programming">Python Programming</a></th>
+                        <td>Learn programming fundamentals with Python.</td>
+                        <td>2 months</td>
+                        <td>&#8377;8,000</td>
+                        <td>Class 10 pass</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="#data-science">Data Science</a></th>
+                        <td>Analyse data and build basic predictive models.</td>
+                        <td>6 months</td>
+                        <td>&#8377;25,000</td>
+                        <td>Undergraduate with basic mathematics</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Graphic Design</th>
+                        <td>Create posters, logos and social media artwork.</td>
+                        <td>3 months</td>
+                        <td>&#8377;10,000</td>
+                        <td>Class 10 pass</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Digital Marketing</th>
+                        <td>Study SEO, social media and online advertising.</td>
+                        <td>2 months</td>
+                        <td>&#8377;9,000</td>
+                        <td>Class 12 pass</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="course-details">
+            <h2>Course Details</h2>
+
+            <section id="web-development">
+                <h3>Web Development</h3>
+                <h4>Objectives</h4>
+                <ul>
+                    <li>Understand how websites work.</li>
+                    <li>Design and publish a multi-page website.</li>
+                </ul>
+                <h4>Topics Covered</h4>
+                <ol>
+                    <li>HTML5 and semantic elements</li>
+                    <li>CSS layouts and responsive design</li>
+                    <li>JavaScript fundamentals</li>
+                    <li>Website hosting</li>
+                </ol>
+                <p><a href="#registration">Register for a course</a></p>
+            </section>
+
+            <section id="python-programming">
+                <h3>Python Programming</h3>
+                <h4>Objectives</h4>
+                <ul>
+                    <li>Write clear and correct Python programs.</li>
+                    <li>Solve problems using programming logic.</li>
+                </ul>
+                <h4>Topics Covered</h4>
+                <ol>
+                    <li>Variables and data types</li>
+                    <li>Conditions and loops</li>
+                    <li>Functions and modules</li>
+                    <li>File handling and object-oriented programming</li>
+                </ol>
+                <p><a href="#registration">Register for a course</a></p>
+            </section>
+
+            <section id="data-science">
+                <h3>Data Science</h3>
+                <h4>Objectives</h4>
+                <ul>
+                    <li>Collect, clean and analyse data.</li>
+                    <li>Present findings using charts.</li>
+                </ul>
+                <h4>Topics Covered</h4>
+                <ol>
+                    <li>Statistics basics</li>
+                    <li>Data handling with Pandas</li>
+                    <li>Data visualisation</li>
+                    <li>Introduction to machine learning</li>
+                </ol>
+                <p><a href="#registration">Register for a course</a></p>
+            </section>
+        </section>
+
+        <hr>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+            <p>Fields marked * are required.</p>
+
+            <form action="#registration" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="full-name">Full Name *</label><br>
+                        <input type="text" id="full-name" name="full_name" required
+                               minlength="3" maxlength="50" pattern="[A-Za-z][A-Za-z .']{2,49}"
+                               title="3 to 50 characters: letters, spaces, dots and apostrophes"
+                               placeholder="Enter your full name" autocomplete="name">
+                    </p>
+                    <p>
+                        <label for="email">Email Address *</label><br>
+                        <input type="email" id="email" name="email" required maxlength="100"
+                               placeholder="name@example.com" autocomplete="email">
+                    </p>
+                    <p>
+                        <label for="phone">Phone Number *</label><br>
+                        <input type="tel" id="phone" name="phone" required
+                               minlength="10" maxlength="10" pattern="[6-9][0-9]{9}"
+                               title="10-digit mobile number starting with 6, 7, 8 or 9"
+                               placeholder="9XXXXXXXXX" autocomplete="tel-national">
+                    </p>
+                    <p>
+                        <label for="dob">Date of Birth *</label><br>
+                        <input type="date" id="dob" name="dob" required
+                               min="1950-01-01" max="2012-12-31" autocomplete="bday">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Gender *</legend>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Course and Education</legend>
+
+                    <p>
+                        <label for="course">Select Course *</label><br>
+                        <select id="course" name="course" required>
+                            <option value="">-- Choose a course --</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="python-programming">Python Programming</option>
+                            <option value="data-science">Data Science</option>
+                            <option value="graphic-design">Graphic Design</option>
+                            <option value="digital-marketing">Digital Marketing</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="qualification">Educational Qualification *</label><br>
+                        <input type="text" id="qualification" name="qualification" required
+                               minlength="2" maxlength="60" placeholder="e.g. Class 12, B.Sc., B.E.">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferred Learning Mode</legend>
+                    <input type="checkbox" id="mode-live" name="learning_mode" value="live">
+                    <label for="mode-live">Live Online</label>
+                    <input type="checkbox" id="mode-recorded" name="learning_mode" value="recorded">
+                    <label for="mode-recorded">Recorded Lessons</label>
+                    <input type="checkbox" id="mode-weekend" name="learning_mode" value="weekend">
+                    <label for="mode-weekend">Weekend Classes</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Address and Resume</legend>
+
+                    <p>
+                        <label for="address">Address *</label><br>
+                        <textarea id="address" name="address" rows="4" cols="40" required
+                                  minlength="10" maxlength="200"
+                                  placeholder="Door number, street, city, PIN code"></textarea>
+                    </p>
+                    <p>
+                        <label for="resume">Upload Resume * (PDF or Word)</label><br>
+                        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </p>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>Who can register for a course?</summary>
+                <p>Anyone who meets the eligibility listed in the course table.</p>
+            </details>
+            <details>
+                <summary>Are the classes fully online?</summary>
+                <p>Yes. You can choose live, recorded or weekend classes.</p>
+            </details>
+            <details>
+                <summary>Will I receive a certificate?</summary>
+                <p>Yes, after completing the course and its final assessment.</p>
+            </details>
+            <details>
+                <summary>Can I pay the fees in instalments?</summary>
+                <p>Courses of three months or longer can be paid in two instalments.</p>
+            </details>
+            <details>
+                <summary>Which file types can I upload as a resume?</summary>
+                <p>PDF, DOC and DOCX files.</p>
+            </details>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <address>
+            Email: <a href="mailto:info@example.com">info@example.com</a><br>
+            Phone: <a href="tel:+910000000000">+91 00000 00000</a><br>
+            Address: 12 Learning Street, Sample City - 000000, India
+        </address>
+
+        <h3>Follow Us</h3>
+        <ul>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+
+        <p><a href="#home">Back to top</a></p>
+        <p><small>&copy; 2026 BrightPath Academy. All rights reserved.</small></p>
+    </footer>
+
+</body>
+</html>
